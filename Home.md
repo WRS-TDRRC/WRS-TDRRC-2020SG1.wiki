@@ -69,4 +69,4 @@ Colors may vary.
 ### Python Script WITHOUT ROS  
     $ ~/choreonoid/build/bin/choreonoid ~/choreonoid/ext/WRS2020SG/script/SG2-DoubleArmV7A.py  
 
-Edited: 7th Feb. 2020
+Edited: 8th Oct. 2020

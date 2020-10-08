@@ -19,7 +19,12 @@ Table: The relations between robots and the stage gate fields(In the table, "V" 
 ![SG1L field overview image](wiki/img/SG1L-WholeView.png)  
 Colors may vary.  
 
-### Python Script  
+### Python Script WITH ROS  
+    $ cd ~/catkin_ws  
+    $ source devel/setup.bash  
+    $ rosrun choreonoid_ros choreonoid devel/share/choreonoid-1.8/WRS2020SG/script/SG1L-DoubleArmV7A.py  
+
+### Python Script WITHOUT ROS  
     $ ~/choreonoid/build/bin/choreonoid ~/choreonoid/ext/WRS2020SG/script/SG1L-DoubleArmV7A.py  
 
 ## SG1M  
@@ -27,10 +32,20 @@ Colors may vary.
 ![SG1M field overview image](wiki/img/SG1M-WholeView.png)  
 Colors may vary.  
 
-### Python Script1  
+### Python Script1 WITH ROS  
+    $ cd ~/catkin_ws  
+    $ source devel/setup.bash  
+    $ rosrun choreonoid_ros choreonoid devel/share/choreonoid-1.8/WRS2020SG/script/SG1M-AizuSpiderSA.py  
+
+### Python Script1 WITHOUT ROS  
     $ ~/choreonoid/build/bin/choreonoid ~/choreonoid/ext/WRS2020SG/script/SG1M-AizuSpiderSA.py  
 
-### Python Script2  
+### Python Script2 WITH ROS  
+    $ cd ~/catkin_ws  
+    $ source devel/setup.bash  
+    $ rosrun choreonoid_ros choreonoid devel/share/choreonoid-1.8/WRS2020SG/script/SG1M-Quadcopter.py  
+
+### Python Script2 WITHOUT ROS  
     $ ~/choreonoid/build/bin/choreonoid ~/choreonoid/ext/WRS2020SG/script/SG1M-Quadcopter.py  
 
 ## SG2  
@@ -46,7 +61,12 @@ Colors may vary.
 1. Removing the angled rod by a large size robot: [mp4(5.7MB)](wiki/img/SG2-RemovingAngledRod-LargeRobot.mp4)
 2. Removing the angled rod by a middle size robot: [mp4(13MB)](wiki/img/SG2-RemovingAngledRod-MiddleRobot.mp4)
 
-### Python Script  
+### Python Script WITH ROS  
+    $ cd ~/catkin_ws  
+    $ source devel/setup.bash  
+    $ rosrun choreonoid_ros choreonoid devel/share/choreonoid-1.8/WRS2020SG/script/SG2-DoubleArmV7A.py  
+
+### Python Script WITHOUT ROS  
     $ ~/choreonoid/build/bin/choreonoid ~/choreonoid/ext/WRS2020SG/script/SG2-DoubleArmV7A.py  
 
 Edited: 7th Feb. 2020
